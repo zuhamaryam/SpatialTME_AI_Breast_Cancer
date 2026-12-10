@@ -32,17 +32,6 @@ The supplied script contains two related workflows:
    - The backend can run the Visium preprocessing, autoencoder, clustering, neighbourhood-heterogeneity calculation, and marker-gene ranking pipeline.
    - The dashboard code includes spatial cluster, gene-expression, and boundary-score views, along with spot-level information and pipeline controls.
 
-## Repository contents
-
-```text
-SpatialTME_GitHub_Package/
-├── spatialtme_ai_breast_cancer.py   # Original uploaded source; unchanged
-├── README.md                        # Project overview, setup, workflow, and figures
-├── requirements.txt                 # Python package dependencies
-├── .gitignore                       # Ignores generated data and local artifacts
-└── assets/                          # Exported figures and dashboard screenshot
-```
-
 ## Dataset
 
 The code requests the following public sample through Scanpy:
@@ -57,16 +46,6 @@ The script does not include a local copy of the dataset. A working internet conn
 
 The supplied source is a **Google Colab-oriented Python script**, not a clean standalone command-line application. It contains a notebook shell command (`!pip install`) and uses `google.colab.output` to expose the dashboard. It also writes the Flask application files to `/content`, which is a Google Colab path.
 
-### Recommended way to run
-
-1. Open [Google Colab](https://colab.research.google.com/).
-2. Create a new notebook.
-3. Copy the contents of `spatialtme_ai_breast_cancer.py` into a notebook code cell. The file is a Colab-exported script; the `!pip` line is intended to run inside a notebook cell.
-4. Select a runtime. A GPU may accelerate PyTorch training, but the code also contains CPU execution paths.
-5. Run the cell and allow the dataset download and package installation to complete.
-6. When the dashboard launch cell executes, Colab exposes the Flask app in an embedded output area.
-
-The script itself has **not been edited** as part of this repository package. It has not been converted into a standalone local application or tested end-to-end in this packaging step.
 
 ### Dependencies
 
